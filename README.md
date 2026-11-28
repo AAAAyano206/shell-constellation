@@ -4,6 +4,9 @@
 
 # 🌌 shell-constellation
 
+[![test](https://github.com/AAAAyano206/shell-constellation/actions/workflows/test.yml/badge.svg)](https://github.com/AAAAyano206/shell-constellation/actions/workflows/test.yml)
+[![constellation card](https://github.com/AAAAyano206/shell-constellation/actions/workflows/constellation-card.yml/badge.svg)](https://github.com/AAAAyano206/shell-constellation/actions/workflows/constellation-card.yml)
+
 > 把 shell 历史打捞成一片星空。
 
 `shell-constellation` 会读 `~/.zsh_history` / `~/.bash_history`，把命令按用途归成 12 个星座，
