@@ -5,6 +5,7 @@
 # 🌌 shell-constellation
 
 [![test](https://github.com/AAAAyano206/shell-constellation/actions/workflows/test.yml/badge.svg)](https://github.com/AAAAyano206/shell-constellation/actions/workflows/test.yml)
+[![release](https://img.shields.io/github/v/release/AAAAyano206/shell-constellation?label=release&color=ff69b4)](https://github.com/AAAAyano206/shell-constellation/releases)
 [![constellation card](https://github.com/AAAAyano206/shell-constellation/actions/workflows/constellation-card.yml/badge.svg)](https://github.com/AAAAyano206/shell-constellation/actions/workflows/constellation-card.yml)
 
 > 把 shell 历史打捞成一片星空。
