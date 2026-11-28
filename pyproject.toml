@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "shell-constellation"
+version = "0.1.0"
+description = "把 shell 历史打捞成一片星空 🌌"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ayano" }]
+keywords = ["shell", "history", "stars", "cli", "fun"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/AAAAyano206/shell-constellation"
+Repository = "https://github.com/AAAAyano206/shell-constellation"
+
+[project.scripts]
+constellation = "constellation.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["constellation"]

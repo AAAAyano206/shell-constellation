@@ -1,0 +1,241 @@
+{
+  "clusters": [
+    {
+      "color": "#d6c6ff",
+      "count": 59,
+      "key": "misc",
+      "label": "小马座",
+      "stars": [
+        {
+          "count": 13,
+          "name": "codex"
+        },
+        {
+          "count": 4,
+          "name": "claude"
+        },
+        {
+          "count": 3,
+          "name": "push"
+        },
+        {
+          "count": 3,
+          "name": "read"
+        },
+        {
+          "count": 3,
+          "name": "僼�"
+        },
+        {
+          "count": 2,
+          "name": "(\\"
+        },
+        {
+          "count": 2,
+          "name": ")"
+        },
+        {
+          "count": 2,
+          "name": "done\\"
+        },
+        {
+          "count": 2,
+          "name": "printenv"
+        },
+        {
+          "count": 2,
+          "name": "set"
+        },
+        {
+          "count": 2,
+          "name": "xattr"
+        },
+        {
+          "count": 1,
+          "name": "H3_ACCESS_MD\\"
+        }
+      ]
+    },
+    {
+      "color": "#b9c3d9",
+      "count": 36,
+      "key": "system",
+      "label": "乌鸦座",
+      "stars": [
+        {
+          "count": 9,
+          "name": "echo"
+        },
+        {
+          "count": 7,
+          "name": "su"
+        },
+        {
+          "count": 5,
+          "name": "printf"
+        },
+        {
+          "count": 4,
+          "name": "bash"
+        },
+        {
+          "count": 4,
+          "name": "source"
+        },
+        {
+          "count": 2,
+          "name": "clear"
+        },
+        {
+          "count": 2,
+          "name": "export"
+        },
+        {
+          "count": 2,
+          "name": "zsh"
+        },
+        {
+          "count": 1,
+          "name": "exit"
+        }
+      ]
+    },
+    {
+      "color": "#ffb3a7",
+      "count": 20,
+      "key": "package",
+      "label": "大熊座",
+      "stars": [
+        {
+          "count": 13,
+          "name": "brew install"
+        },
+        {
+          "count": 4,
+          "name": "brew update"
+        },
+        {
+          "count": 3,
+          "name": "brew"
+        }
+      ]
+    },
+    {
+      "color": "#c9b6ff",
+      "count": 18,
+      "key": "files",
+      "label": "小熊座",
+      "stars": [
+        {
+          "count": 7,
+          "name": "cd"
+        },
+        {
+          "count": 3,
+          "name": "ls"
+        },
+        {
+          "count": 2,
+          "name": "cat"
+        },
+        {
+          "count": 2,
+          "name": "rm"
+        },
+        {
+          "count": 1,
+          "name": "chmod"
+        },
+        {
+          "count": 1,
+          "name": "find"
+        },
+        {
+          "count": 1,
+          "name": "sed"
+        },
+        {
+          "count": 1,
+          "name": "tar"
+        }
+      ]
+    },
+    {
+      "color": "#7be0d6",
+      "count": 18,
+      "key": "network",
+      "label": "天鹅座",
+      "stars": [
+        {
+          "count": 11,
+          "name": "curl"
+        },
+        {
+          "count": 7,
+          "name": "ssh"
+        }
+      ]
+    },
+    {
+      "color": "#f2b45e",
+      "count": 17,
+      "key": "git",
+      "label": "猎户座",
+      "stars": [
+        {
+          "count": 11,
+          "name": "git"
+        },
+        {
+          "count": 3,
+          "name": "git clone"
+        },
+        {
+          "count": 2,
+          "name": "git config"
+        },
+        {
+          "count": 1,
+          "name": "git ls-remote"
+        }
+      ]
+    },
+    {
+      "color": "#9ee493",
+      "count": 6,
+      "key": "node",
+      "label": "双子座",
+      "stars": [
+        {
+          "count": 2,
+          "name": "node"
+        },
+        {
+          "count": 2,
+          "name": "npm"
+        },
+        {
+          "count": 2,
+          "name": "npm install"
+        }
+      ]
+    },
+    {
+      "color": "#ff9ec7",
+      "count": 3,
+      "key": "editor",
+      "label": "天猫座",
+      "stars": [
+        {
+          "count": 3,
+          "name": "nano"
+        }
+      ]
+    }
+  ],
+  "generated": "2026-11-28 20:53",
+  "source": ".zsh_history",
+  "total": 177,
+  "unique": 62,
+  "version": 1
+}
