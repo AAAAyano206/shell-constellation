@@ -105,6 +105,14 @@ constellation json --pretty   # 机器可读的星图
 > 快照来自本机历史，所以更新星空的做法是：本地 `constellation snapshot` → 提交 `.constellation/sky.json`。
 > CI 不读历史，只负责把快照画成卡片。
 
+## 发版
+
+1. 改 `pyproject.toml` 和包里 `__init__.py` 的版本号，在 `CHANGELOG.md` 顶部补一段 `## v0.2.0`
+2. `git tag -a v0.2.0 -m "v0.2.0" && git push origin v0.2.0`
+3. `release` 工作流会自动跑测试、构建 wheel/sdist，并按 CHANGELOG 生成中文 Release
+
+要重发已有版本，就在 Actions 里手动跑 `release`、填上 tag——会更新那次 Release 的说明和附件。
+
 ## 开发
 
 ```
